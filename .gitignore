@@ -1,0 +1,35 @@
+# ====================================================================
+# .gitignore za Haoticni Kupidon (C# / Visual Studio)
+# ====================================================================
+
+## --- KORISNICKE I LOKALNE POSTAVKE VISUAL STUDIJA ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vshost.exe
+*.vshost.exe.config
+*.vshost.exe.manifest
+
+## --- KOMPAJLIRANI IZLAZI (Sva 3 projekta) ---
+[Bb]in/
+[Oo]bj/
+
+## --- NUGET PAKETI ---
+packages/
+!packages/repository.config
+*.nuget.props
+*.nuget.targets
+
+## --- REZULTATI TESTIRANJA I LOGOVI ---
+Generated_Code/
+TestResults/
+*.log
+*.log.*
+
+## --- PRIVREMENI FAJLOVI OPERATIVNOG SISTEMA ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
